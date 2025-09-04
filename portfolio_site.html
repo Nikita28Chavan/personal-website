@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nikita Chavan - Portfolio</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(120deg, #1d2b64, #f8cdda);
+      color: #fff;
+      line-height: 1.6;
+    }
+    header {
+      text-align: center;
+      padding: 60px 20px;
+      background: rgba(0, 0, 0, 0.4);
+    }
+    header h1 {
+      margin: 0;
+      font-size: 3rem;
+    }
+    header p {
+      margin-top: 10px;
+      font-size: 1.2rem;
+      font-style: italic;
+    }
+    .container {
+      max-width: 1000px;
+      margin: auto;
+      padding: 40px 20px;
+    }
+    .section {
+      margin-bottom: 50px;
+    }
+    .section h2 {
+      border-bottom: 2px solid #fff;
+      display: inline-block;
+      margin-bottom: 20px;
+      font-size: 2rem;
+    }
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: rgba(255, 255, 255, 0.1);
+      padding: 20px;
+      border-radius: 12px;
+      transition: transform 0.3s ease;
+    }
+    .card:hover {
+      transform: scale(1.05);
+    }
+    a {
+      color: #ffe082;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: rgba(0, 0, 0, 0.4);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Nikita Chavan</h1>
+    <p>CS–IT Student | Java & Backend Enthusiast | Problem Solver</p>
+  </header>
+
+  <div class="container">
+    <section class="section">
+      <h2>About Me</h2>
+      <p>Hello! I'm Nikita, a CS–IT engineering student passionate about backend development, solving LeetCode problems, and learning new programming languages. I enjoy building projects that solve real-world problems while exploring modern technologies.</p>
+    </section>
+
+    <section class="section">
+      <h2>Projects</h2>
+      <div class="projects">
+        <div class="card">
+          <h3>💳 Digital MenuCard</h3>
+          <p>A contactless food ordering system using PHP & SQL with QR code integration and real-time menu updates.</p>
+        </div>
+        <div class="card">
+          <h3>📊 Smart Expense Tracker</h3>
+          <p>Java-based console app using OOP & Collections to manage expenses with automatic data persistence.</p>
+        </div>
+        <div class="card">
+          <h3>🏭 Warehouse Item Picker</h3>
+          <p>Java Swing application using BFS traversal to compute shortest paths in a warehouse layout.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Contact</h2>
+      <p>Email: <a href="mailto:nikitachavangdsc@gmail.com">nikitachavangdsc@gmail.com</a></p>
+      <p>GitHub: <a href="https://github.com/Nikita28Chavan" target="_blank">github.com/Nikita28Chavan</a></p>
+      <p>LinkedIn: <a href="https://www.linkedin.com/in/nikita-chavan-8372a32aa/" target="_blank">linkedin.com/in/nikita-chavan</a></p>
+    </section>
+  </div>
+
+  <footer>
+    <p>© 2025 Nikita Chavan | Built with ❤️ and code</p>
+  </footer>
+</body>
+</html>
